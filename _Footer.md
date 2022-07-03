@@ -2,7 +2,7 @@
 
 ---
 
-⏳ 1회차(7.3) - OT, 1장
+⏳ [1회차(7.3) - OT, 1장](https://github.com/Soongsil-Developers/bookclub-2022-cleancode/wiki/1%EC%9E%A5-%EA%B9%A8%EB%81%97%ED%95%9C-%EC%BD%94%EB%93%9C)
 
 ⏳ 2회차(7.17) - 2, 3장
 
